@@ -1,62 +1,60 @@
-&#x20;\<h1 align="center">Hey, I'm Eswar Vallabha 👋\</h1>
 
-\<h3 align="center">Golang Backend Engineer | Distributed Systems | Open Source\</h3>
+<h1 align="center">Hey, I'm Eswar Vallabha 👋</h1>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=00ADD8&center=true&vCenter=true&width=650&lines=Building+reliable+backend+systems;Exploring+distributed+systems+%26+internals;Contributing+to+open+source;Turning+complex+problems+into+simple+solutions](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=18\&pause=1000\&color=00ADD8\&center=true\&vCenter=true\&width=650\&lines=Building+reliable+backend+systems;Exploring+distributed+systems+%26+internals;Contributing+to+open+source;Turning+complex+problems+into+simple+solutions)" />
-\</p>
+<h3 align="center">Golang Backend Engineer | Distributed Systems | Open Source</h3>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/VallabhaE](https://github.com/VallabhaE)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/vallabhar/](https://www.linkedin.com/in/vallabhar/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:eashwarvallabha180\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=00ADD8&center=true&vCenter=true&width=650&lines=Building+reliable+backend+systems;Exploring+distributed+systems;Contributing+to+open+source;Understanding+systems+under+the+hood" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/VallabhaE">GitHub</a> •
+  <a href="https://www.linkedin.com/in/vallabhar/">LinkedIn</a> •
+  <a href="mailto:eashwarvallabha180@gmail.com">Email</a>
+</p>
 
 ---
 
-### `$ whoami`
+### 👨‍💻 About Me
 
-I'm a Backend Software Engineer with **3 years of experience**, building backend services and working on trading platforms.
+Backend Software Engineer with **3 years of experience**, building backend services and working on trading platforms.
 
 I enjoy understanding how systems work under the hood — from Go concurrency and database internals to distributed systems and infrastructure.
 
-- ⚙️ **Currently building:** Backend services for trading platforms.
-- 🧠 **Deep diving into:** Go internals, system design, databases and Kubernetes.
-- 🌱 **Open source:** Exploring Go open source and seeking meaningful contributions.
-- 🔭 **Interested in:** Performance engineering, reliability and distributed systems.
-- 🎯 **Philosophy:** Understand the problem deeply. Build the simplest reliable solution.
+- ⚙️ Currently building backend services for trading platforms.
+- 🧠 Deep diving into Go internals, system design, databases and Kubernetes.
+- 🌱 Exploring open-source projects, especially Go-based projects.
+- 🔭 Interested in performance engineering, reliability and distributed systems.
+- 🎯 Philosophy: Understand the problem deeply. Build the simplest reliable solution.
 
-### `$ tech --stack`
+---
 
-**Languages**
+### 🛠️ Tech Stack
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=go,java](https://skillicons.dev/icons?i=go,java)" />
-\</p>
+<p align="center">
+  <strong>Languages</strong><br/>
+  <img src="https://skillicons.dev/icons?i=go,java" />
+</p>
 
-**Backend & Data**
+<p align="center">
+  <strong>Backend & Databases</strong><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,redis,postgres,nginx" />
+</p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,redis,postgres,nginx](https://skillicons.dev/icons?i=mysql,redis,postgres,nginx)" />
-\</p>
+<p align="center">
+  <strong>Infrastructure & Tools</strong><br/>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,linux,git,github,grafana,prometheus" />
+</p>
 
-**Infrastructure & Engineering**
+<p align="center">
+  <strong>Core Concepts</strong><br/>
+  Microservices · REST APIs · gRPC · Concurrency · WebSockets ·
+  Event-Driven Architecture · Database Optimization · System Design
+</p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,aws,linux,git,github,grafana,prometheus](https://skillicons.dev/icons?i=docker,kubernetes,aws,linux,git,github,grafana,prometheus)" />
-\</p>
+---
 
-**Core areas**
-
-`Microservices` · `REST APIs` · `gRPC` · `Concurrency` · `WebSockets` · `Event-Driven Architecture` · `Database Optimization` · `System Design`
-
-### `$ experience --highlights`
+### 💼 Experience
 
 **Backend Software Engineer | IOURING**
 
@@ -70,7 +68,9 @@ I enjoy understanding how systems work under the hood — from Go concurrency an
 - Contributed to enterprise software development.
 - Gained experience working in professional software engineering environments.
 
-### `$ ls ~/projects`
+---
+
+### 🚀 Projects
 
 **01. Go Microservices**
 
@@ -84,36 +84,32 @@ Hands-on implementation of StatefulSets, persistent storage, headless services a
 
 `Kubernetes` `MySQL` `StatefulSets` `Docker`
 
-**03. Open Source Contributions**
+**03. Open Source**
 
-Exploring real-world Go codebases and working towards meaningful contributions to open-source projects.
+Exploring real-world Go codebases and working towards meaningful contributions.
 
 `Go` `Coraza` `System Internals`
 
-### `$ open-source --interests`
+---
 
-I believe reading production code and contributing to existing projects is one of the best ways to become a better engineer.
 
-Currently exploring:
+### 📊 GitHub Statistics
 
-- [Coraza](https://github.com/corazawaf/coraza) — Open-source Web Application Firewall written in Go.
-- [CRIU](https://github.com/checkpoint-restore/criu) — Checkpoint/Restore In Userspace.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=VallabhaE&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VallabhaE&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-**Interested in:** Go tooling, performance, developer experience, infrastructure and system internals.
-
-### `$ github --stats`
-
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=VallabhaE&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=VallabhaE\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=VallabhaE&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=VallabhaE\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=VallabhaE&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=VallabhaE\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img width="95%" src="https://streak-stats.demolab.com?user=VallabhaE&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-\<p align="center">   \<b>Build. Break. Understand. Improve.\</b>   \<br/>   \<i>Always curious about what happens under the hood.\</i> \</p>
+<h3 align="center">Build. Break. Understand. Improve.</h3>
 
-\<p align="center">   📍 India · Open to meaningful engineering opportunities \</p>
+<p align="center">
+  <i>Always curious about what happens under the hood.</i>
+  <br/>
+  📍 India · Open to meaningful engineering opportunities
+</p>
